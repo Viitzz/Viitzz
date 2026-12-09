@@ -2,8 +2,6 @@
 
 <img src="assets/banner.svg" alt="Viitzz — Víctor Urrea García" width="100%" />
 
-<img src="assets/avatar.png" alt="Viitzz pixel art avatar" width="120" />
-
 [English](README.md) · [Español](README.es.md)
 
 <img src="assets/quote-en.svg" alt="If you try, you may fail; if you don&#x27;t try, you&#x27;ve already failed." width="620" />
@@ -11,7 +9,6 @@
 <img src="assets/tagline-en.svg" alt="while (!success) { success = tryAgain(); }" width="440" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-urrea-garc%C3%ADa-2009a7409/)
-[![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Viitzz)
 
 </div>
 
@@ -72,10 +69,6 @@ Docker · Git · GitHub · Linux · Windows Server
 
 <div align="center">
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Viitzz&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=ef4444&icon_color=ef4444&text_color=f5f5f5)](https://github.com/Viitzz)
+![GitHub statistics](assets/stats.svg)
 
 </div>
-
-## Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/victor-urrea-garc%C3%ADa-2009a7409/) · [GitHub](https://github.com/Viitzz)
